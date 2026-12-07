@@ -30,7 +30,7 @@
   ],
   "functions": {
     "api/*.js": {
-      "includeFiles": "site-v2/contenu.json"
+      "includeFiles": "site-v2/*.json"
     }
   },
   "rewrites": [
