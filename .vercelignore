@@ -1,6 +1,7 @@
 # Remplace .gitignore pour Vercel : garder les exclusions privées
 WhatsApp*
 *.ogg
+*.docx
 logo
 site/public
 node_modules

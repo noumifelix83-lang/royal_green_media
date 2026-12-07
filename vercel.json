@@ -5,8 +5,13 @@
   "outputDirectory": "site/public",
   "redirects": [
     {
-      "source": "/v1",
-      "destination": "/v1/index.html",
+      "source": "/v1/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/v1/:page*",
+      "destination": "/",
       "permanent": false
     },
     {
@@ -30,7 +35,7 @@
   ],
   "functions": {
     "api/*.js": {
-      "includeFiles": "site-v2/*.json"
+      "includeFiles": "site/*.json"
     }
   },
   "rewrites": [
@@ -75,15 +80,6 @@
         {
           "key": "Referrer-Policy",
           "value": "same-origin"
-        }
-      ]
-    },
-    {
-      "source": "/v1/:x*",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex"
         }
       ]
     }

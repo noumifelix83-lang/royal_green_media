@@ -8,7 +8,7 @@ const u = new URL(url);
 u.searchParams.delete('sslmode');
 // Supabase signe avec sa propre autorité : la liaison est chiffrée, le certificat n'est pas vérifié ici
 const c = new pg.Client({ connectionString: u.href, ssl: { rejectUnauthorized: false } });
-const lire = f => JSON.parse(fs.readFileSync(new URL(`../site-v2/${f}.json`, import.meta.url), 'utf8'));
+const lire = f => JSON.parse(fs.readFileSync(new URL(`../site/${f}.json`, import.meta.url), 'utf8'));
 await c.connect();
 try {
   await c.query('begin');

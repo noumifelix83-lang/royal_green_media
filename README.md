@@ -20,11 +20,10 @@ En local, les données vont dans `.donnees-locales/`, jamais dans la base en lig
 
 - `api/` : pages du journal, photos et actions de la rédaction (fonctions Vercel)
 - `lib/` : articles, connexion, accès à Supabase et fabrication des pages
-- `site-v2/redaction/` : écrans de l'espace de rédaction
-- `site-v2/assets/` et `site-v2/photos/` : styles, polices et photos d'exemple
-- `site-v2/contenu.json` : rubriques et réglages de départ
+- `site/redaction/` : écrans de l'espace de rédaction
+- `site/assets/` et `site/photos/` : styles, polices et photos d'exemple
+- `site/contenu.json` : rubriques et réglages de départ
 - `supabase/schema.sql` : tables et stockage des photos
-- `site/` : version 1 du journal, gardée en archive à l'adresse `/v1`
 - `logo/` : logo en SVG et PNG
 
 ## Mise en ligne

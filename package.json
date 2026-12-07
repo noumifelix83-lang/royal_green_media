@@ -6,7 +6,7 @@
     "node": ">=20"
   },
   "scripts": {
-    "build": "node site-v2/build.mjs && node site/build.mjs",
+    "build": "node site/build.mjs",
     "local": "npm run build && node serveur-local.mjs",
     "base": "node --env-file=.env.local outils/preparer-base.mjs",
     "compte": "node --env-file=.env.local outils/compte.mjs"

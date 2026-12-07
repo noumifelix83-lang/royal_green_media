@@ -8,7 +8,7 @@ process.env.STOCKAGE_LOCAL ||= path.resolve('.donnees-locales');
 process.env.SESSION_SECRET ||= 'secret-local-uniquement-pour-les-essais-0000';
 const base = path.join(process.env.STOCKAGE_LOCAL, 'base.json');
 if (!fs.existsSync(base)) {
-  const lire = f => JSON.parse(fs.readFileSync(`site-v2/${f}.json`, 'utf8')), { mosaique, chiffre, mot } = lire('contenu');
+  const lire = f => JSON.parse(fs.readFileSync(`site/${f}.json`, 'utf8')), { mosaique, chiffre, mot } = lire('contenu');
   fs.mkdirSync(process.env.STOCKAGE_LOCAL, { recursive: true });
   fs.writeFileSync(base, JSON.stringify({ articles: lire('articles-exemple'), reglages: { mosaique, chiffre, mot } }));
 }
