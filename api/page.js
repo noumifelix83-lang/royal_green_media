@@ -19,3 +19,9 @@ export async function GET(request) {
   const corps = creerRendu(await chargerJournal(), hote ? `https://${hote}` : u.origin).parNom(nom, u.searchParams.get('q') || '');
   return corps ? html(corps, 200, nom !== 'recherche') : html(introuvable(), 404, true);
 }
+
+// Certains services vérifient un lien sans télécharger la page
+export async function HEAD(request) {
+  const r = await GET(request);
+  return new Response(null, { status: r.status, headers: r.headers });
+}

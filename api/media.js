@@ -8,3 +8,9 @@ export async function GET(request) {
   if (!photo) return new Response('Photo introuvable', { status: 404 });
   return new Response(photo, { headers: { 'Content-Type': 'image/jpeg', 'Cache-Control': 'public, max-age=31536000, immutable', 'Vercel-CDN-Cache-Control': 'max-age=31536000', 'X-Content-Type-Options': 'nosniff' } });
 }
+
+// Certains services vérifient un lien sans télécharger la page
+export async function HEAD(request) {
+  const r = await GET(request);
+  return new Response(null, { status: r.status, headers: r.headers });
+}
