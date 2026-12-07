@@ -77,6 +77,15 @@
           "value": "same-origin"
         }
       ]
+    },
+    {
+      "source": "/v1/:x*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
     }
   ]
 }
