@@ -1,0 +1,9 @@
+# Remplace .gitignore pour Vercel : garder les exclusions privées
+WhatsApp*
+*.ogg
+logo
+site/public
+node_modules
+.env*
+.claude
+.git
