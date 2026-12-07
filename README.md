@@ -8,9 +8,10 @@ Il faut Node.js 18 ou plus récent. Aucune dépendance à installer.
 
 ```
 node site/build.mjs
+node site-v2/build.mjs
 ```
 
-Les pages sont créées dans `site/public/`. Ouvrez `site/public/index.html` dans un navigateur.
+Les pages sont créées dans `site/public/`. Ouvrez `site/public/index.html` (version 1, « l'arbre ») ou `site/public/v2/index.html` (version 2, « le damier ») dans un navigateur. Lancez toujours la version 1 en premier, car elle vide le dossier.
 
 ## Organisation
 
@@ -19,6 +20,9 @@ Les pages sont créées dans `site/public/`. Ouvrez `site/public/index.html` dan
 - `site/contenu/rubriques.json` : les six rubriques
 - `site/assets/` : styles, polices et logos du site
 - `site/build.mjs` : gabarits, illustrations et génération des pages
+
+- `site-v2/` : version 2, qui reprend les articles de la version 1 et y ajoute les siens (`contenu.json`)
+- `site-v2/photos/` et `photos.json` : photos CC0 ou du domaine public, avec leur origine. Chaque article de la version 2 doit avoir une photo en deux tailles (`slug.jpg`, `slug-p.jpg`)
 
 ## Ajouter un article
 

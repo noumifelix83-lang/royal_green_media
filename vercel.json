@@ -2,6 +2,13 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "",
-  "buildCommand": "node site/build.mjs",
-  "outputDirectory": "site/public"
+  "buildCommand": "node site/build.mjs && node site-v2/build.mjs",
+  "outputDirectory": "site/public",
+  "redirects": [
+    {
+      "source": "/v2",
+      "destination": "/v2/index.html",
+      "permanent": false
+    }
+  ]
 }
