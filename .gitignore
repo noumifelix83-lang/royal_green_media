@@ -1,0 +1,13 @@
+# Échanges privés avec le client
+WhatsApp*
+*.ogg
+
+# Première piste de logo, non retenue
+logo/ancienne-piste/
+
+# Pages générées par site/build.mjs
+site/public/
+
+node_modules/
+.env*
+.claude/

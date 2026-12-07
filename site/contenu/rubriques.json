@@ -1,0 +1,8 @@
+[
+ {"id":"canopee","nom":"Canopée","sujet":"Politiques et climat","intro":"Là où se prennent les grandes décisions : lois, négociations internationales, choix publics."},
+ {"id":"energie","nom":"Énergie","sujet":"Solaire, eau, mobilité","intro":"Produire, stocker et consommer autrement : les technologies et leurs limites."},
+ {"id":"recoltes","nom":"Récoltes","sujet":"Résultats et enquêtes","intro":"Ce que les projets verts donnent réellement, une fois les promesses vérifiées."},
+ {"id":"pousses","nom":"Pousses","sujet":"Entreprises et innovation","intro":"Celles et ceux qui entreprennent, testent et inventent des métiers durables."},
+ {"id":"seve","nom":"Sève","sujet":"Finance verte","intro":"L’argent qui fait circuler la transition : investissements, crédits, marchés du carbone."},
+ {"id":"racines","nom":"Racines","sujet":"Terre, eau, forêts","intro":"Tout part du sol : agriculture, forêts, eau et biodiversité."}
+]
