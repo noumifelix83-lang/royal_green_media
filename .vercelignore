@@ -7,3 +7,7 @@ node_modules
 .env*
 .claude
 .git
+.donnees-locales
+ACCES-REDACTION.txt
+supabase
+outils

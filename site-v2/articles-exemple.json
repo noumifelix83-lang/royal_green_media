@@ -1,0 +1,1189 @@
+[
+ {
+  "id": "ce-que-change-economie-verte",
+  "slug": "ce-que-change-economie-verte",
+  "statut": "publie",
+  "publie": "2026-12-07T08:00:00.000Z",
+  "modifie": "2026-12-07T08:00:00.000Z",
+  "titre": "Ce que l’économie verte change vraiment",
+  "chapo": "Produire de la richesse sans épuiser ce qui la rend possible : l’idée est simple, sa mise en pratique touche à tout, du champ à la banque.",
+  "rubrique": "climat",
+  "signature": "La rédaction",
+  "retenir": [
+   "Une économie verte vise à la fois le climat, les ressources et l’équité sociale.",
+   "Elle concerne tous les secteurs, pas seulement l’environnement.",
+   "Elle se juge à ses résultats, pas à son étiquette."
+  ],
+  "texte": [
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Le Programme des Nations unies pour l’environnement décrit l’économie verte par trois qualités : elle émet peu de carbone, elle utilise les ressources avec sobriété et elle n’exclut personne. Retirez l’une des trois, et l’édifice penche."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Compter ce qui ne l’était pas"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Une forêt abattue fait monter le chiffre d’affaires d’une scierie. La perte d’eau, de sol et d’ombre, elle, n’apparaît sur aucune facture. L’économie verte commence par là : rendre visibles des coûts que quelqu’un finit toujours par payer, souvent les plus pauvres et souvent plus tard."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Tous les métiers sont concernés"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Un maçon qui choisit ses matériaux, une commerçante qui réduit ses pertes, un banquier qui examine le risque climatique d’un prêt : chacun tient une partie de la réponse. Parler d’un « secteur vert » à part fait oublier que la transition se joue surtout dans les activités ordinaires."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Garder l’esprit critique"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Un projet n’est pas vertueux parce qu’il se dit vert. Qui en profite ? Qui en supporte les effets ? Que se passe-t-il quand les subventions s’arrêtent ? Ce sont les questions que ce journal posera à chaque page."
+     }
+    ]
+   }
+  ],
+  "photo": {
+   "src": "photos/ce-que-change-economie-verte",
+   "legende": "Dans les rizières en terrasses",
+   "auteur": "",
+   "licence": "CC0",
+   "source": "https://www.rawpixel.com/image/6111469/photo-image-public-domain-green-nature"
+  },
+  "version": 1
+ },
+ {
+  "id": "vocabulaire-negociations-climat",
+  "slug": "vocabulaire-negociations-climat",
+  "statut": "publie",
+  "publie": "2026-12-07T08:00:00.000Z",
+  "modifie": "2026-12-07T08:00:00.000Z",
+  "titre": "COP, GIEC, CDN : le climat sans jargon",
+  "chapo": "Trois sigles reviennent à chaque sommet. Les comprendre suffit pour suivre l’essentiel des débats.",
+  "rubrique": "climat",
+  "signature": "La rédaction",
+  "retenir": [
+   "La COP négocie, le GIEC évalue la science, la CDN engage un pays.",
+   "Le GIEC ne dicte aucune politique."
+  ],
+  "texte": [
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "La COP est la conférence des parties à la convention des Nations unies sur les changements climatiques. Les États s’y retrouvent en principe chaque année, et les décisions s’y prennent par consensus. C’est ce qui rend les textes lents à écrire."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Le GIEC évalue"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Créé en 1988, le Groupe d’experts intergouvernemental sur l’évolution du climat ne mène pas ses propres recherches. Il fait la synthèse des études publiées dans le monde et en résume le degré de certitude."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "La CDN engage"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "La contribution déterminée au niveau national est la feuille de route de chaque pays dans le cadre de l’accord de Paris de 2015. Elle est révisée tous les cinq ans. C’est le document à lire pour savoir ce que votre pays a promis."
+     }
+    ]
+   }
+  ],
+  "photo": {
+   "src": "photos/vocabulaire-negociations-climat",
+   "legende": "Le drapeau des Nations unies",
+   "auteur": "Grant is a Grant",
+   "licence": "Domaine public",
+   "source": "https://www.flickr.com/photos/29794819@N08/51391946784"
+  },
+  "version": 1
+ },
+ {
+  "id": "achats-publics-verts",
+  "slug": "achats-publics-verts",
+  "statut": "publie",
+  "publie": "2026-12-07T08:00:00.000Z",
+  "modifie": "2026-12-07T08:00:00.000Z",
+  "titre": "Quand l’État achète plus vert",
+  "chapo": "Cantines, véhicules, bâtiments : la commande publique peut faire naître un marché entier.",
+  "rubrique": "climat",
+  "signature": "La rédaction",
+  "retenir": [
+   "Le prix d’achat ne dit pas le coût total.",
+   "Des critères clairs ouvrent la porte aux petites entreprises."
+  ],
+  "texte": [
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Une administration achète des repas, des ampoules, des routes. En changeant ses critères, elle donne aux fournisseurs une raison d’investir."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Regarder le coût complet"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Un équipement bon marché qui consomme beaucoup et tombe en panne vite coûte cher. Le raisonnement en coût complet additionne l’achat, l’usage, l’entretien et la fin de vie."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Ne pas fermer la porte"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Des exigences trop complexes favorisent les grands groupes. Découper les marchés en lots et demander des preuves simples permet aux entreprises locales de répondre."
+     }
+    ]
+   }
+  ],
+  "photo": {
+   "src": "photos/achats-publics-verts",
+   "legende": "Une rue et ses autobus",
+   "auteur": "David Marcu",
+   "licence": "CC0",
+   "source": "https://stocksnap.io/photo/streets-bus-96EF76D433"
+  },
+  "version": 1
+ },
+ {
+  "id": "solaire-domicile-questions",
+  "slug": "solaire-domicile-questions",
+  "statut": "publie",
+  "publie": "2026-12-07T08:00:00.000Z",
+  "modifie": "2026-12-07T08:00:00.000Z",
+  "titre": "Solaire à la maison : les questions à poser avant d’acheter",
+  "chapo": "Le panneau est rarement le problème. Tout se joue dans le calcul des besoins, la batterie et l’entretien.",
+  "rubrique": "energie",
+  "signature": "La rédaction",
+  "retenir": [
+   "Listez vos appareils avant de demander un devis.",
+   "Faites préciser par écrit la garantie de chaque élément."
+  ],
+  "texte": [
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Une installation décevante est souvent une installation mal dimensionnée. Avant de comparer les prix, notez vos appareils, leur puissance et leurs heures d’utilisation."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "De quoi ai-je besoin la nuit ?"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Les panneaux produisent le jour. Ce que vous consommez le soir passe par la batterie, qui s’use et devra être remplacée. Demandez sa durée de vie en nombre de cycles."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Qui vient en cas de panne ?"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Panneaux, onduleur et batterie n’ont pas la même garantie. Exigez le détail par écrit, avec le nom de la personne qui assure le dépannage. Et prévoyez le nettoyage : la poussière réduit la production."
+     }
+    ]
+   }
+  ],
+  "photo": {
+   "src": "photos/solaire-domicile-questions",
+   "legende": "Contrôle de panneaux solaires",
+   "auteur": "GlacierNPS",
+   "licence": "Domaine public",
+   "source": "https://www.flickr.com/photos/43288043@N04/51374458643"
+  },
+  "version": 1
+ },
+ {
+  "id": "stockage-energies-renouvelables",
+  "slug": "stockage-energies-renouvelables",
+  "statut": "publie",
+  "publie": "2026-12-07T08:00:00.000Z",
+  "modifie": "2026-12-07T08:00:00.000Z",
+  "titre": "Le stockage, pièce maîtresse du renouvelable",
+  "chapo": "Le soleil se couche, le vent tombe. Garder l’énergie devient aussi important que la produire.",
+  "rubrique": "energie",
+  "signature": "La rédaction",
+  "retenir": [
+   "Aucune solution de stockage ne convient à tous les usages.",
+   "Déplacer la consommation est parfois la meilleure batterie."
+  ],
+  "texte": [
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Un réseau électrique doit équilibrer à chaque instant production et consommation. Avec des sources variables, il lui faut de la souplesse."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Plusieurs réservoirs"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Les batteries répondent vite et couvrent quelques heures. Les stations de pompage remontent de l’eau vers un bassin en altitude, puis la turbinent au moment voulu."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Consommer au bon moment"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Pomper l’eau, produire du froid ou charger un véhicule en milieu de journée évite de stocker. Cette flexibilité demande surtout de l’organisation."
+     }
+    ]
+   }
+  ],
+  "photo": {
+   "src": "photos/stockage-energies-renouvelables",
+   "legende": "Un barrage hydroélectrique",
+   "auteur": "Juhele_CZ",
+   "licence": "CC0",
+   "source": "https://www.flickr.com/photos/96541566@N06/51861550002"
+  },
+  "version": 1
+ },
+ {
+  "id": "verifier-promesse-ecologique",
+  "slug": "verifier-promesse-ecologique",
+  "statut": "publie",
+  "publie": "2026-12-07T08:00:00.000Z",
+  "modifie": "2026-12-07T08:00:00.000Z",
+  "titre": "Comment vérifier une promesse écologique",
+  "chapo": "« Naturel », « neutre », « responsable » : quelques réflexes pour distinguer un engagement d’un slogan.",
+  "rubrique": "decryptages",
+  "signature": "La rédaction",
+  "retenir": [
+   "Une promesse sérieuse donne un périmètre, une date et une preuve.",
+   "Cherchez ce que l’annonce ne dit pas."
+  ],
+  "texte": [
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Les mots les plus rassurants sont souvent les moins précis. Commencez par demander : de quoi parle-t-on exactement ? Du produit, de son emballage ou de toute l’entreprise ?"
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Chercher le point de départ"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Une baisse de moitié ne veut rien dire sans année de référence. Un objectif lointain sans étape intermédiaire non plus."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Remonter à la preuve"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Un label vaut par son cahier des charges et par l’indépendance de ceux qui contrôlent. Si l’entreprise s’attribue elle-même son logo vert, il s’agit de publicité."
+     }
+    ]
+   }
+  ],
+  "photo": {
+   "src": "photos/verifier-promesse-ecologique",
+   "legende": "Un rayon de fruits et légumes",
+   "auteur": "",
+   "licence": "CC0",
+   "source": "https://www.rawpixel.com/image/6082112/vegetables-supermarket"
+  },
+  "version": 1
+ },
+ {
+  "id": "mesurer-impact-projet-vert",
+  "slug": "mesurer-impact-projet-vert",
+  "statut": "publie",
+  "publie": "2026-12-07T08:00:00.000Z",
+  "modifie": "2026-12-07T08:00:00.000Z",
+  "titre": "Projet vert : quatre chiffres à demander",
+  "chapo": "Le nombre d’arbres plantés fait de belles affiches. Le nombre d’arbres vivants raconte une autre histoire.",
+  "rubrique": "decryptages",
+  "signature": "La rédaction",
+  "retenir": [
+   "Préférez les résultats durables aux volumes annoncés.",
+   "Un bon projet publie aussi ses échecs."
+  ],
+  "texte": [
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Pour juger un projet, quatre chiffres en disent plus qu’un long rapport."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Les quatre chiffres"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "La situation de départ, d’abord : sans elle, aucun progrès n’est mesurable. Ensuite le résultat encore visible après plusieurs années, comme le taux de survie des plants. Puis le coût par résultat obtenu. Enfin, la part des revenus qui reste aux habitants."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Accepter les mauvaises nouvelles"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Un projet qui ne signale aucune difficulté n’a sans doute pas été évalué. La transparence sur les échecs est un signe de sérieux."
+     }
+    ]
+   }
+  ],
+  "photo": {
+   "src": "photos/mesurer-impact-projet-vert",
+   "legende": "Jeunes plants en pépinière",
+   "auteur": "GlacierNPS",
+   "licence": "Domaine public",
+   "source": "https://www.flickr.com/photos/43288043@N04/51510834042"
+  },
+  "version": 1
+ },
+ {
+  "id": "dechets-organiques-compost",
+  "slug": "dechets-organiques-compost",
+  "statut": "publie",
+  "publie": "2026-12-07T08:00:00.000Z",
+  "modifie": "2026-12-07T08:00:00.000Z",
+  "titre": "Du tas d’ordures au sac de compost",
+  "chapo": "Transformer les déchets organiques en produit vendable paraît évident. Le métier se gagne pourtant au moment du tri.",
+  "rubrique": "entreprises",
+  "signature": "La rédaction",
+  "retenir": [
+   "La qualité du tri fait la qualité du compost.",
+   "Il faut trouver les acheteurs avant de produire."
+  ],
+  "texte": [
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Épluchures, invendus de marché, résidus de récolte : la matière première ne manque pas. Encore faut-il qu’elle arrive propre."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Trier à la source"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Un morceau de verre ou de plastique suffit à faire perdre la confiance d’un maraîcher. Les collectes les plus simples passent par de gros producteurs réguliers, comme les marchés et les restaurants."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Vendre un résultat"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Un agriculteur n’achète pas du compost, il achète un sol plus fertile. Une parcelle de démonstration convainc mieux qu’un dépliant."
+     }
+    ]
+   }
+  ],
+  "photo": {
+   "src": "photos/dechets-organiques-compost",
+   "legende": "Un tracteur remue un tas de matière organique",
+   "auteur": "USFWS Mountain Prairie",
+   "licence": "Domaine public",
+   "source": "https://www.flickr.com/photos/51986662@N05/51297174983"
+  },
+  "version": 1
+ },
+ {
+  "id": "lancer-entreprise-verte",
+  "slug": "lancer-entreprise-verte",
+  "statut": "publie",
+  "publie": "2026-12-07T08:00:00.000Z",
+  "modifie": "2026-12-07T08:00:00.000Z",
+  "titre": "Entreprendre vert : partir du problème, pas du label",
+  "chapo": "Les clients paient d’abord pour une solution. L’avantage écologique vient la renforcer.",
+  "rubrique": "entreprises",
+  "signature": "La rédaction",
+  "retenir": [
+   "Testez la demande avant d’investir.",
+   "L’argument vert ne remplace pas un bon service."
+  ],
+  "texte": [
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Peu de clients cherchent un produit « durable ». Ils cherchent une lampe qui éclaire, un emballage qui protège, une facture plus légère."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Tester petit"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Dix clients qui paient apprennent davantage qu’une centaine d’avis favorables. Une première version modeste permet de corriger sans s’endetter."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Mesurer dès le début"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Notez l’eau, l’énergie et les déchets économisés. Ces données serviront à convaincre des partenaires et à éviter les promesses exagérées."
+     }
+    ]
+   }
+  ],
+  "photo": {
+   "src": "photos/lancer-entreprise-verte",
+   "legende": "Mesure d’une pièce en bois",
+   "auteur": "James Frid",
+   "licence": "CC0",
+   "source": "https://stocksnap.io/photo/calipers-carpenter-GWIDWSKJJJ"
+  },
+  "version": 1
+ },
+ {
+  "id": "obligation-verte-mode-emploi",
+  "slug": "obligation-verte-mode-emploi",
+  "statut": "publie",
+  "publie": "2026-12-07T08:00:00.000Z",
+  "modifie": "2026-12-07T08:00:00.000Z",
+  "titre": "L’obligation verte, mode d’emploi",
+  "chapo": "C’est un emprunt comme un autre, à une différence près : l’émetteur dit à quoi servira l’argent.",
+  "rubrique": "finance",
+  "signature": "La rédaction",
+  "retenir": [
+   "L’argent doit financer des projets environnementaux désignés.",
+   "Le risque dépend de l’emprunteur, pas de la couleur du titre."
+  ],
+  "texte": [
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Une obligation est un prêt accordé par des investisseurs à un État, une banque ou une entreprise. Elle devient « verte » lorsque les fonds sont réservés à des projets environnementaux."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Une histoire récente"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "La Banque européenne d’investissement a ouvert la voie en 2007, suivie par la Banque mondiale en 2008. Des principes volontaires encadrent depuis la sélection des projets et le suivi des fonds."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Lire le rapport d’allocation"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "C’est là que l’émetteur indique où l’argent est allé. Sans ce document, ou sans avis extérieur, la prudence s’impose."
+     }
+    ]
+   }
+  ],
+  "photo": {
+   "src": "photos/obligation-verte-mode-emploi",
+   "legende": "Une éolienne sous un ciel chargé",
+   "auteur": "Ian Livesey",
+   "licence": "CC0",
+   "source": "https://stocksnap.io/photo/wind-mill-7MAJHHS0PL"
+  },
+  "version": 1
+ },
+ {
+  "id": "credit-carbone-explique",
+  "slug": "credit-carbone-explique",
+  "statut": "publie",
+  "publie": "2026-12-07T08:00:00.000Z",
+  "modifie": "2026-12-07T08:00:00.000Z",
+  "titre": "Crédit carbone : ce que l’on achète vraiment",
+  "chapo": "Un crédit correspond à une tonne de CO₂ évitée ou retirée de l’air. Toute la difficulté est de le prouver.",
+  "rubrique": "finance",
+  "signature": "La rédaction",
+  "retenir": [
+   "Un crédit représente une tonne d’équivalent CO₂.",
+   "Réduire ses propres émissions passe avant la compensation."
+  ],
+  "texte": [
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Une entreprise finance un projet et reçoit en échange des crédits, qu’elle utilise pour compenser une partie de ses émissions. Le mécanisme est simple, sa solidité beaucoup moins."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "La question qui compte"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Le projet aurait-il eu lieu sans cet argent ? Si oui, le crédit n’a rien changé. Il faut aussi que le carbone reste stocké : une forêt peut brûler."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Et les communautés ?"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Les habitants doivent connaître le contrat, sa durée et le partage des revenus avant de s’engager. Leurs droits sur la terre sont le premier point à vérifier."
+     }
+    ]
+   }
+  ],
+  "photo": {
+   "src": "photos/credit-carbone-explique",
+   "legende": "Une forêt dans la brume",
+   "auteur": "Juhele_CZ",
+   "licence": "CC0",
+   "source": "https://www.flickr.com/photos/96541566@N06/54644364613"
+  },
+  "version": 1
+ },
+ {
+  "id": "agroforesterie-cultiver-sous-arbres",
+  "slug": "agroforesterie-cultiver-sous-arbres",
+  "statut": "publie",
+  "publie": "2026-12-07T08:00:00.000Z",
+  "modifie": "2026-12-07T08:00:00.000Z",
+  "titre": "L’agroforesterie, ou l’art de cultiver sous les arbres",
+  "chapo": "Associer arbres et cultures protège le sol et diversifie les revenus. À condition de choisir les bonnes espèces.",
+  "rubrique": "agriculture",
+  "signature": "La rédaction",
+  "retenir": [
+   "Les arbres apportent ombre, matière organique et revenus.",
+   "Une mauvaise association crée de la concurrence."
+  ],
+  "texte": [
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Le cacao ou le café poussent volontiers sous ombrage. Cette pratique ancienne revient au centre des discussions sur l’agriculture durable."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Ce que l’arbre donne"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Ses feuilles nourrissent le sol, ses racines le retiennent, son ombre tempère la chaleur. Fruits et bois complètent la récolte principale."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Ce qu’il peut prendre"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Trop serrés, les arbres privent les cultures de lumière et d’eau. L’espacement, la taille et le choix des espèces demandent un vrai savoir-faire, que les paysans voisins possèdent souvent déjà."
+     }
+    ]
+   }
+  ],
+  "photo": {
+   "src": "photos/agroforesterie-cultiver-sous-arbres",
+   "legende": "Cerises de café encore vertes",
+   "auteur": "grabe",
+   "licence": "Domaine public",
+   "source": "https://www.flickr.com/photos/86785198@N00/47270923692"
+  },
+  "version": 1
+ },
+ {
+  "id": "sol-vivant-retient-eau",
+  "slug": "sol-vivant-retient-eau",
+  "statut": "publie",
+  "publie": "2026-12-07T08:00:00.000Z",
+  "modifie": "2026-12-07T08:00:00.000Z",
+  "titre": "Un sol vivant garde mieux l’eau",
+  "chapo": "Avant de creuser un forage, regardons ce que la terre laisse filer.",
+  "rubrique": "agriculture",
+  "signature": "La rédaction",
+  "retenir": [
+   "Un sol couvert perd moins d’eau.",
+   "La matière organique agit comme une éponge."
+  ],
+  "texte": [
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Sur une terre nue et tassée, la pluie ruisselle et emporte la couche fertile. Sur une terre couverte, elle s’infiltre."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Couvrir"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Résidus de culture, paille ou plantes de couverture limitent l’évaporation et amortissent le choc des gouttes."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Nourrir"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Compost et fumier entretiennent les vers et les micro-organismes qui creusent et structurent le sol. Les effets se construisent saison après saison."
+     }
+    ]
+   }
+  ],
+  "photo": {
+   "src": "photos/sol-vivant-retient-eau",
+   "legende": "De jeunes plants et leurs racines",
+   "auteur": "NRCS Montana",
+   "licence": "Domaine public",
+   "source": "https://www.flickr.com/photos/160831427@N06/51914391611"
+  },
+  "version": 1
+ },
+ {
+  "id": "vehicule-electrique-questions",
+  "slug": "vehicule-electrique-questions",
+  "statut": "publie",
+  "publie": "2026-12-07T08:00:00.000Z",
+  "modifie": "2026-12-07T08:00:00.000Z",
+  "titre": "Rouler à l’électrique : faire ses comptes avant de changer",
+  "chapo": "Le prix affiché ne suffit pas. Trajets, recharge et batterie décident de l’intérêt réel.",
+  "rubrique": "energie",
+  "signature": "La rédaction",
+  "retenir": [
+   "Partez de vos trajets quotidiens, pas de l’autonomie maximale.",
+   "Vérifiez où et à quel prix vous pourrez recharger."
+  ],
+  "texte": [
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Un véhicule électrique coûte souvent plus cher à l’achat et moins cher à l’usage. L’équilibre dépend du nombre de kilomètres parcourus et du prix local de l’électricité."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Où recharger ?"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "La recharge à domicile ou au travail est la plus simple. Sans elle, il faut s’assurer qu’une borne fiable se trouve sur le trajet habituel."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Et l’origine du courant ?"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Le bénéfice pour le climat grandit quand l’électricité est peu carbonée. Le poids du véhicule compte aussi : deux roues légères demandent bien moins d’énergie et de matériaux qu’une grosse voiture."
+     }
+    ]
+   }
+  ],
+  "photo": {
+   "src": "photos/vehicule-electrique-questions",
+   "legende": "Un emplacement de recharge",
+   "auteur": "",
+   "licence": "CC0",
+   "source": "https://www.rawpixel.com/image/6042882/photo-image-public-domain-white-free"
+  },
+  "version": 1
+ },
+ {
+  "id": "petits-prets-verts",
+  "slug": "petits-prets-verts",
+  "statut": "publie",
+  "publie": "2026-12-07T08:00:00.000Z",
+  "modifie": "2026-12-07T08:00:00.000Z",
+  "titre": "Petits prêts, grands effets ? Le crédit vert de proximité",
+  "chapo": "Un réfrigérateur sobre ou une pompe solaire peuvent changer un commerce. Le prêt doit suivre le rythme des revenus.",
+  "rubrique": "finance",
+  "signature": "La rédaction",
+  "retenir": [
+   "Les économies réalisées doivent aider à rembourser.",
+   "Le coût total du crédit compte plus que la mensualité."
+  ],
+  "texte": [
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Beaucoup de petites activités savent quel équipement leur ferait gagner de l’argent. Il leur manque la somme de départ."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Un calendrier adapté"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Un maraîcher encaisse à la récolte, une commerçante chaque jour. Des échéances mal placées transforment un bon investissement en dette difficile."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Les questions à poser"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Quel est le coût total, frais compris ? Que se passe-t-il si l’appareil tombe en panne ? Le prêteur a-t-il vérifié la qualité du matériel ? Un crédit vert reste un crédit."
+     }
+    ]
+   }
+  ],
+  "photo": {
+   "src": "photos/petits-prets-verts",
+   "legende": "L’étal d’un marché",
+   "auteur": "Leeroy",
+   "licence": "CC0",
+   "source": "https://stocksnap.io/photo/fruits-vegetables-AA39511B59"
+  },
+  "version": 1
+ },
+ {
+  "id": "reparer-plutot-que-jeter",
+  "slug": "reparer-plutot-que-jeter",
+  "statut": "publie",
+  "publie": "2026-12-07T08:00:00.000Z",
+  "modifie": "2026-12-07T08:00:00.000Z",
+  "titre": "Réparer plutôt que jeter, un métier d’avenir",
+  "chapo": "Téléphones, ventilateurs, pompes : prolonger la vie des objets crée du travail que l’on ne délocalise pas.",
+  "rubrique": "entreprises",
+  "signature": "La rédaction",
+  "retenir": [
+   "Prolonger l’usage évite de fabriquer du neuf.",
+   "L’accès aux pièces détachées est décisif."
+  ],
+  "texte": [
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Pour un téléphone, l’essentiel de l’empreinte écologique vient de sa fabrication. Le garder plus longtemps est donc l’un des gestes les plus efficaces."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Le nerf de la guerre : les pièces"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Un réparateur dépend des pièces, des schémas et de la façon dont l’objet est assemblé. Un boîtier collé décourage là où quatre vis suffiraient."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Gagner la confiance"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Un devis clair, une garantie même courte et la restitution des pièces remplacées font la différence avec le bricolage."
+     }
+    ]
+   }
+  ],
+  "photo": {
+   "src": "photos/reparer-plutot-que-jeter",
+   "legende": "À l’intérieur d’un appareil électronique",
+   "auteur": "geekabit",
+   "licence": "CC0",
+   "source": "https://www.flickr.com/photos/184075130@N04/52511523476"
+  },
+  "version": 1
+ },
+ {
+  "id": "recyclage-plastique-limites",
+  "slug": "recyclage-plastique-limites",
+  "statut": "publie",
+  "publie": "2026-12-07T08:00:00.000Z",
+  "modifie": "2026-12-07T08:00:00.000Z",
+  "titre": "Plastique : ce que le recyclage ne peut pas faire",
+  "chapo": "Trier est utile. Mais tous les plastiques ne se recyclent pas, et la matière perd souvent en qualité.",
+  "rubrique": "decryptages",
+  "signature": "La rédaction",
+  "retenir": [
+   "Recyclable ne veut pas dire recyclé.",
+   "Réduire et réutiliser passent avant recycler."
+  ],
+  "texte": [
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Le mot « plastique » désigne des matières très différentes. Les bouteilles transparentes trouvent facilement preneur. Les sachets à plusieurs couches, beaucoup moins."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Recyclable ou recyclé ?"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Un emballage peut être recyclable en théorie sans qu’aucune usine proche ne le traite. La seule question utile est de savoir ce qu’il devient ici."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "L’ordre des priorités"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Éviter l’emballage inutile, réutiliser, puis recycler : l’ordre compte. Le recyclage traite une partie du problème, il n’autorise pas à produire sans limite."
+     }
+    ]
+   }
+  ],
+  "photo": {
+   "src": "photos/recyclage-plastique-limites",
+   "legende": "Balles de plastique avant recyclage",
+   "auteur": "",
+   "licence": "CC0",
+   "source": "https://www.rawpixel.com/image/9658088/recycling-sorting"
+  },
+  "version": 1
+ },
+ {
+  "id": "mangroves-rempart-cotes",
+  "slug": "mangroves-rempart-cotes",
+  "statut": "publie",
+  "publie": "2026-12-07T08:00:00.000Z",
+  "modifie": "2026-12-07T08:00:00.000Z",
+  "titre": "Les mangroves, rempart vivant des côtes",
+  "chapo": "Leurs racines freinent les vagues, abritent les poissons et stockent du carbone. Les protéger coûte moins que les remplacer.",
+  "rubrique": "agriculture",
+  "signature": "La rédaction",
+  "retenir": [
+   "Les mangroves amortissent les vagues et limitent l’érosion.",
+   "Restaurer est plus difficile que protéger."
+  ],
+  "texte": [
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Entre terre et mer, les palétuviers poussent là où presque aucun arbre ne survit. Leurs racines enchevêtrées cassent l’énergie des vagues et retiennent les sédiments."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Une économie à part entière"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "De nombreux poissons et crustacés y passent leurs premiers mois. Quand la mangrove recule, la pêche s’en ressent."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "c": [
+     {
+      "x": "Protéger d’abord"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "c": [
+     {
+      "x": "Le sol gorgé d’eau conserve du carbone accumulé pendant des siècles. Replanter ne suffit pas toujours : il faut la bonne espèce, au bon endroit, avec une circulation d’eau rétablie et l’accord des riverains."
+     }
+    ]
+   }
+  ],
+  "photo": {
+   "src": "photos/mangroves-rempart-cotes",
+   "legende": "Palétuviers à marée basse",
+   "auteur": "Gary Lee Todd, Ph.D.",
+   "licence": "Domaine public",
+   "source": "https://www.flickr.com/photos/101561334@N08/51864106330"
+  },
+  "version": 1
+ }
+]

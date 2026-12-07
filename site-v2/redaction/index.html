@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Espace de rédaction | Royal Green Media</title>
+<link rel="icon" href="/assets/icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/redaction/redaction.css">
+<script type="module" src="/redaction/redaction.js"></script>
+</head>
+<body>
+<header class="haut" id="haut" hidden>
+  <a href="/" target="_blank" rel="noopener"><img src="/assets/bandeau-couleur.svg" alt="Voir le journal"></a>
+  <nav aria-label="Rédaction">
+    <a href="#/">Articles</a>
+    <a href="#/accueil">Le chiffre et le mot</a>
+    <a href="#/compte">Mon compte</a>
+  </nav>
+</header>
+<main id="ecran"><noscript>Activez JavaScript dans votre navigateur pour utiliser l’espace de rédaction.</noscript></main>
+<div id="annonce" role="status" aria-live="polite"></div>
+
+<dialog id="d-connexion" aria-labelledby="t-connexion">
+  <form id="f-connexion">
+    <img src="/assets/bandeau-couleur.svg" alt="Royal Green Media">
+    <h1 id="t-connexion">Espace de rédaction</h1>
+    <p id="motif" hidden></p>
+    <label>Adresse e-mail <input name="email" type="email" autocomplete="username" required></label>
+    <label>Mot de passe <input name="motDePasse" type="password" autocomplete="current-password" required></label>
+    <label class="coche"><input type="checkbox" id="voir-mdp"> Afficher le mot de passe</label>
+    <p class="erreur" role="alert" hidden></p>
+    <button class="fort">Se connecter</button>
+  </form>
+</dialog>
+
+<dialog id="d-question" aria-labelledby="t-question">
+  <form method="dialog">
+    <h2 id="t-question"></h2>
+    <p></p>
+    <label hidden><span></span> <input name="valeur" type="text" inputmode="url" placeholder="https://"></label>
+    <div class="boutons"><button value="oui" class="fort"></button><button value="non" formnovalidate>Annuler</button></div>
+  </form>
+</dialog>
+
+<dialog id="d-apercu" aria-label="Aperçu de l’article">
+  <div class="apercu-haut"><strong>Aperçu de l’article</strong><button type="button" class="fort">Fermer l’aperçu</button></div>
+  <iframe title="Aperçu de l’article" sandbox="allow-same-origin"></iframe>
+</dialog>
+</body>
+</html>

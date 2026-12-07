@@ -1,20 +1,49 @@
 {
-"rubriques":[
- {"id":"climat","v1":"canopee","nom":"Climat","intro":"Négociations, lois et choix publics face au réchauffement."},
- {"id":"energie","v1":"energie","nom":"Énergie","intro":"Produire, stocker et consommer autrement."},
- {"id":"finance","v1":"seve","nom":"Finance verte","intro":"Où va l’argent de la transition, et à quelles conditions."},
- {"id":"entreprises","v1":"pousses","nom":"Entreprises","intro":"Celles et ceux qui inventent des métiers durables."},
- {"id":"agriculture","v1":"racines","nom":"Agriculture","intro":"Terre, eau, forêts : tout part du sol."},
- {"id":"decryptages","v1":"recoltes","nom":"Décryptages","intro":"Les promesses vertes passées au crible."}
-],
-"mosaique":["ce-que-change-economie-verte","solaire-domicile-questions","mangroves-rempart-cotes"],
-"chiffre":{"valeur":"1 tonne","texte":"C’est la quantité de CO₂ que représente un seul crédit carbone.","article":"credit-carbone-explique"},
-"mot":{"terme":"Additionnalité","texte":"Un projet est additionnel s’il n’aurait pas vu le jour sans le financement apporté. Sans elle, un crédit carbone ne compense rien.","article":"credit-carbone-explique"},
-"articles":[
-{"slug":"vehicule-electrique-questions","rubrique":"energie","date":"2026-12-07","titre":"Rouler à l’électrique : faire ses comptes avant de changer","chapo":"Le prix affiché ne suffit pas. Trajets, recharge et batterie décident de l’intérêt réel.","retenir":["Partez de vos trajets quotidiens, pas de l’autonomie maximale.","Vérifiez où et à quel prix vous pourrez recharger."],"texte":["Un véhicule électrique coûte souvent plus cher à l’achat et moins cher à l’usage. L’équilibre dépend du nombre de kilomètres parcourus et du prix local de l’électricité.","## Où recharger ?","La recharge à domicile ou au travail est la plus simple. Sans elle, il faut s’assurer qu’une borne fiable se trouve sur le trajet habituel.","## Et l’origine du courant ?","Le bénéfice pour le climat grandit quand l’électricité est peu carbonée. Le poids du véhicule compte aussi : deux roues légères demandent bien moins d’énergie et de matériaux qu’une grosse voiture."]},
-{"slug":"petits-prets-verts","rubrique":"seve","date":"2026-12-07","titre":"Petits prêts, grands effets ? Le crédit vert de proximité","chapo":"Un réfrigérateur sobre ou une pompe solaire peuvent changer un commerce. Le prêt doit suivre le rythme des revenus.","retenir":["Les économies réalisées doivent aider à rembourser.","Le coût total du crédit compte plus que la mensualité."],"texte":["Beaucoup de petites activités savent quel équipement leur ferait gagner de l’argent. Il leur manque la somme de départ.","## Un calendrier adapté","Un maraîcher encaisse à la récolte, une commerçante chaque jour. Des échéances mal placées transforment un bon investissement en dette difficile.","## Les questions à poser","Quel est le coût total, frais compris ? Que se passe-t-il si l’appareil tombe en panne ? Le prêteur a-t-il vérifié la qualité du matériel ? Un crédit vert reste un crédit."]},
-{"slug":"reparer-plutot-que-jeter","rubrique":"pousses","date":"2026-12-07","titre":"Réparer plutôt que jeter, un métier d’avenir","chapo":"Téléphones, ventilateurs, pompes : prolonger la vie des objets crée du travail que l’on ne délocalise pas.","retenir":["Prolonger l’usage évite de fabriquer du neuf.","L’accès aux pièces détachées est décisif."],"texte":["Pour un téléphone, l’essentiel de l’empreinte écologique vient de sa fabrication. Le garder plus longtemps est donc l’un des gestes les plus efficaces.","## Le nerf de la guerre : les pièces","Un réparateur dépend des pièces, des schémas et de la façon dont l’objet est assemblé. Un boîtier collé décourage là où quatre vis suffiraient.","## Gagner la confiance","Un devis clair, une garantie même courte et la restitution des pièces remplacées font la différence avec le bricolage."]},
-{"slug":"recyclage-plastique-limites","rubrique":"recoltes","date":"2026-12-07","titre":"Plastique : ce que le recyclage ne peut pas faire","chapo":"Trier est utile. Mais tous les plastiques ne se recyclent pas, et la matière perd souvent en qualité.","retenir":["Recyclable ne veut pas dire recyclé.","Réduire et réutiliser passent avant recycler."],"texte":["Le mot « plastique » désigne des matières très différentes. Les bouteilles transparentes trouvent facilement preneur. Les sachets à plusieurs couches, beaucoup moins.","## Recyclable ou recyclé ?","Un emballage peut être recyclable en théorie sans qu’aucune usine proche ne le traite. La seule question utile est de savoir ce qu’il devient ici.","## L’ordre des priorités","Éviter l’emballage inutile, réutiliser, puis recycler : l’ordre compte. Le recyclage traite une partie du problème, il n’autorise pas à produire sans limite."]},
-{"slug":"mangroves-rempart-cotes","rubrique":"racines","date":"2026-12-07","titre":"Les mangroves, rempart vivant des côtes","chapo":"Leurs racines freinent les vagues, abritent les poissons et stockent du carbone. Les protéger coûte moins que les remplacer.","retenir":["Les mangroves amortissent les vagues et limitent l’érosion.","Restaurer est plus difficile que protéger."],"texte":["Entre terre et mer, les palétuviers poussent là où presque aucun arbre ne survit. Leurs racines enchevêtrées cassent l’énergie des vagues et retiennent les sédiments.","## Une économie à part entière","De nombreux poissons et crustacés y passent leurs premiers mois. Quand la mangrove recule, la pêche s’en ressent.","## Protéger d’abord","Le sol gorgé d’eau conserve du carbone accumulé pendant des siècles. Replanter ne suffit pas toujours : il faut la bonne espèce, au bon endroit, avec une circulation d’eau rétablie et l’accord des riverains."]}
-]
+ "rubriques": [
+  {
+   "id": "climat",
+   "nom": "Climat",
+   "intro": "Négociations, lois et choix publics face au réchauffement."
+  },
+  {
+   "id": "energie",
+   "nom": "Énergie",
+   "intro": "Produire, stocker et consommer autrement."
+  },
+  {
+   "id": "finance",
+   "nom": "Finance verte",
+   "intro": "Où va l’argent de la transition, et à quelles conditions."
+  },
+  {
+   "id": "entreprises",
+   "nom": "Entreprises",
+   "intro": "Celles et ceux qui inventent des métiers durables."
+  },
+  {
+   "id": "agriculture",
+   "nom": "Agriculture",
+   "intro": "Terre, eau, forêts : tout part du sol."
+  },
+  {
+   "id": "decryptages",
+   "nom": "Décryptages",
+   "intro": "Les promesses vertes passées au crible."
+  }
+ ],
+ "mosaique": [
+  "ce-que-change-economie-verte",
+  "solaire-domicile-questions",
+  "mangroves-rempart-cotes"
+ ],
+ "chiffre": {
+  "valeur": "1 tonne",
+  "texte": "C’est la quantité de CO₂ que représente un seul crédit carbone.",
+  "article": "credit-carbone-explique"
+ },
+ "mot": {
+  "terme": "Additionnalité",
+  "texte": "Un projet est additionnel s’il n’aurait pas vu le jour sans le financement apporté. Sans elle, un crédit carbone ne compense rien.",
+  "article": "credit-carbone-explique"
+ }
 }

@@ -12,3 +12,5 @@ node_modules/
 .env*
 .claude/
 .vercel/
+.donnees-locales/
+ACCES-REDACTION.txt

@@ -1,8 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "installCommand": "",
-  "buildCommand": "node site-v2/build.mjs && node site/build.mjs",
+  "buildCommand": "npm run build",
   "outputDirectory": "site/public",
   "redirects": [
     {
@@ -24,6 +23,60 @@
       "source": "/v2/:page*",
       "destination": "/:page*",
       "permanent": false
+    }
+  ],
+  "regions": [
+    "cdg1"
+  ],
+  "functions": {
+    "api/*.js": {
+      "includeFiles": "site-v2/contenu.json"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/media/:f",
+      "destination": "/api/media?f=:f"
+    },
+    {
+      "source": "/((?!api/).*)",
+      "destination": "/api/page?p=$1"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/redaction/:x*",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "same-origin"
+        }
+      ]
+    },
+    {
+      "source": "/redaction",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "same-origin"
+        }
+      ]
     }
   ]
 }

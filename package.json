@@ -1,0 +1,20 @@
+{
+  "name": "royal-green-media",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node site-v2/build.mjs && node site/build.mjs",
+    "local": "npm run build && node serveur-local.mjs",
+    "base": "node --env-file=.env.local outils/preparer-base.mjs",
+    "compte": "node --env-file=.env.local outils/compte.mjs"
+  },
+  "dependencies": {
+    "@vercel/functions": "^3.12.1"
+  },
+  "devDependencies": {
+    "pg": "^8.13.0"
+  }
+}

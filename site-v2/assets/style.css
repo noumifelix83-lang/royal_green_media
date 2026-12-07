@@ -200,3 +200,10 @@ footer li a{display:block;padding:8px 0}
   .texte{font-size:1.1875rem}
 }
 @media(prefers-reduced-motion:reduce){.vue img{transition:none}.vue:hover img,article:hover>.vue img{transform:none}}
+
+/* Mise en forme du texte des articles */
+.texte a{color:var(--fonce);text-decoration:underline;text-underline-offset:.16em}
+.texte ul{list-style:square;padding-left:1.2em;margin:1.1em 0}
+.texte li+li{margin-top:.35em}
+.texte ul+p,.texte blockquote+p{margin-top:1.1em}
+.texte blockquote{margin:1.4em 0;font:600 1.6rem/1.25 var(--slab);color:var(--fonce)}
