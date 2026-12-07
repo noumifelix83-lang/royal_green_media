@@ -11,3 +11,4 @@ site/public/
 node_modules/
 .env*
 .claude/
+.vercel/

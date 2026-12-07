@@ -126,3 +126,6 @@ footer :focus-visible{outline-color:#fff}
   .liste{grid-template-columns:1fr;gap:40px;padding:44px 0 60px}
   .texte{font-size:1.1875rem}
 }
+
+.demo{background:var(--nuit);color:#fff;text-align:center;padding:8px 20px;font:500 .875rem/1.4 var(--sans)}
+.lien{text-decoration:underline;text-underline-offset:.16em}

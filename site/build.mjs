@@ -5,6 +5,8 @@ import { fileURLToPath } from 'node:url';
 
 const D = path.dirname(fileURLToPath(import.meta.url));
 const OUT = path.join(D, 'public');
+// Version de démonstration par défaut. Mettre DEMO=0 pour la vraie mise en ligne.
+const DEMO = process.env.DEMO !== '0';
 const lire = f => fs.readFileSync(path.join(D, f), 'utf8');
 const rubriques = JSON.parse(lire('contenu/rubriques.json'));
 const articles = JSON.parse(lire('contenu/articles.json'));
@@ -36,10 +38,10 @@ const sillons = [-260, -40, 150, 320, 480, 650, 840, 1060].map((x, i) => `<path 
 const paysage = `<svg class="paysage" viewBox="0 0 900 640" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration : des champs cultivés, des arbres et des éoliennes sous un grand soleil"><path fill="#DCEFD8" d="M0 0H900V640H0Z"/><circle cx="610" cy="235" r="150" fill="#fff"/><path fill="#A5D9A6" d="M0 330C160 230 300 250 450 310S760 250 900 290V640H0Z"/><g fill="#046738">${eolienne(190, 300, .88, 15)}${eolienne(300, 290, .62, 50)}</g><path fill="#39B449" d="M0 400C200 320 380 350 540 380S800 340 900 350V640H0Z"/><g fill="#04452A">${arbre(700, 372, 1.25)}${arbre(780, 362, .95)}${arbre(632, 380, .8)}</g><path fill="#046738" d="M0 470C260 390 600 400 900 450V640H0Z"/><g fill="none" stroke="#6CCB76" stroke-width="7" stroke-linecap="round">${sillons}</g></svg>`;
 
 // --- Gabarits
-const page = ({ titre, desc, corps, actif }) => `<!doctype html>
+const page = ({ titre, desc, corps, actif, base = '' }) => `<!doctype html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8">${base}${DEMO ? '<meta name="robots" content="noindex,nofollow">' : ''}
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${e(titre)}</title>
 <meta name="description" content="${e(desc)}">
@@ -52,6 +54,7 @@ const page = ({ titre, desc, corps, actif }) => `<!doctype html>
 <body>
 <a class="saut" href="#contenu">Aller au contenu</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>${symbole}</defs></svg>
+${DEMO ? '<p class="demo">Version de démonstration : les articles sont des exemples.</p>' : ''}
 <header class="tete">
 <div class="large tete-haut"><a href="index.html"><img class="logo" src="assets/bandeau-couleur.svg" alt="Royal Green Media, accueil"></a><a class="apropos" href="a-propos.html">Le journal</a></div>
 <nav aria-label="Rubriques"><ul class="large">${rubriques.map(r => `<li><a href="${urlR(r)}"${actif === r.id ? ' aria-current="page"' : ''}><b>${e(r.nom)}</b><span>${e(r.sujet)}</span></a></li>`).join('')}</ul></nav>
@@ -93,5 +96,9 @@ for (const a of articles) {
 ecrire('a-propos.html', {
   titre: 'Le journal | Royal Green Media', desc: 'Pourquoi Royal Green Media, et comment lire ses six rubriques.',
   corps: ouverture('canopee', `<h1>Un journal qui se lit comme un arbre</h1><p>Royal Green Media raconte l’économie verte de la canopée, où se prennent les décisions, jusqu’aux racines, où pousse tout le reste.</p>`) + `<div class="large liste">${rubriques.map(r => `<article class="carte"><h2><a href="${urlR(r)}">${e(r.nom)}</a></h2><p>${e(r.intro)}</p></article>`).join('')}</div>`,
+});
+ecrire('404.html', {
+  titre: 'Page introuvable | Royal Green Media', desc: 'Cette page n’existe pas.', base: '<base href="/">',
+  corps: ouverture('pousses', `<h1>Rien n’a poussé ici</h1><p>Cette page n’existe pas ou a changé d’adresse. <a class="lien" href="index.html">Revenir à l’accueil</a></p>`),
 });
 console.log(`${articles.length} articles, ${fs.readdirSync(OUT).filter(f => f.endsWith('.html')).length} pages dans public/`);
