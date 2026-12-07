@@ -1,10 +1,10 @@
-// Génère le journal dans public/ : node build.mjs
+// Version 1, conservée en archive dans public/v1/. À lancer après site-v2/build.mjs
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const D = path.dirname(fileURLToPath(import.meta.url));
-const OUT = path.join(D, 'public');
+const OUT = path.join(D, 'public/v1');
 // Version de démonstration par défaut. Mettre DEMO=0 pour la vraie mise en ligne.
 const DEMO = process.env.DEMO !== '0';
 const lire = f => fs.readFileSync(path.join(D, f), 'utf8');
@@ -98,7 +98,7 @@ ecrire('a-propos.html', {
   corps: ouverture('canopee', `<h1>Un journal qui se lit comme un arbre</h1><p>Royal Green Media raconte l’économie verte de la canopée, où se prennent les décisions, jusqu’aux racines, où pousse tout le reste.</p>`) + `<div class="large liste">${rubriques.map(r => `<article class="carte"><h2><a href="${urlR(r)}">${e(r.nom)}</a></h2><p>${e(r.intro)}</p></article>`).join('')}</div>`,
 });
 ecrire('404.html', {
-  titre: 'Page introuvable | Royal Green Media', desc: 'Cette page n’existe pas.', base: '<base href="/">',
+  titre: 'Page introuvable | Royal Green Media', desc: 'Cette page n’existe pas.', base: '<base href="/v1/">',
   corps: ouverture('pousses', `<h1>Rien n’a poussé ici</h1><p>Cette page n’existe pas ou a changé d’adresse. <a class="lien" href="index.html">Revenir à l’accueil</a></p>`),
 });
-console.log(`${articles.length} articles, ${fs.readdirSync(OUT).filter(f => f.endsWith('.html')).length} pages dans public/`);
+console.log(`${articles.length} articles, ${fs.readdirSync(OUT).filter(f => f.endsWith('.html')).length} pages dans site/public/v1/`);

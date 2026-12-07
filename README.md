@@ -1,17 +1,17 @@
 # Royal Green Media
 
-Journal en ligne consacré à l'économie verte. La page d'accueil se lit comme un arbre, de la canopée aux racines.
+Journal en ligne consacré à l'économie verte. La version 2, au format presse, est le site principal. La version 1 est conservée en archive.
 
 ## Générer le site
 
 Il faut Node.js 18 ou plus récent. Aucune dépendance à installer.
 
 ```
-node site/build.mjs
 node site-v2/build.mjs
+node site/build.mjs
 ```
 
-Les pages sont créées dans `site/public/`. Ouvrez `site/public/index.html` (version 1, « l'arbre ») ou `site/public/v2/index.html` (version 2, « le damier ») dans un navigateur. Lancez toujours la version 1 en premier, car elle vide le dossier.
+Les pages sont créées dans `site/public/`. Ouvrez `site/public/index.html` (site principal) ou `site/public/v1/index.html` (archive) dans un navigateur. Lancez toujours `site-v2` en premier, car ce script vide le dossier.
 
 ## Organisation
 

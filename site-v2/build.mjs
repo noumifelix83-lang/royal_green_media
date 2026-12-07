@@ -1,12 +1,12 @@
-// Version 2 du journal. À lancer après site/build.mjs : node site-v2/build.mjs
-// Les pages sont créées dans site/public/v2/
+// Version 2, site principal : node site-v2/build.mjs
+// Les pages sont créées dans site/public/. Ce script vide le dossier : le lancer en premier.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const D = path.dirname(fileURLToPath(import.meta.url));
 const V1 = path.join(D, '../site');
-const OUT = path.join(V1, 'public/v2');
+const OUT = path.join(V1, 'public');
 const DEMO = process.env.DEMO !== '0';
 const json = f => JSON.parse(fs.readFileSync(f, 'utf8'));
 const C = json(path.join(D, 'contenu.json'));
@@ -30,10 +30,10 @@ const titre = (a, h) => `<h${h}><a href="${url(a)}">${e(a.titre)}</a></h${h}>`;
 const carte = (a, { h = 3, classe = '', chapo = true, rub = false, grand = false } = {}) => `<article class="carte ${classe}">${vue(a, { grand })}<div>${rub ? tag(a) : ''}${titre(a, h)}${chapo ? `<p>${e(a.chapo)}</p>` : ''}</div></article>`;
 const entete = r => `<header class="bloc-tete"><h2><a href="${urlR(r)}">${e(r.nom)}</a></h2><p>${e(r.intro)}</p></header>`;
 
-const page = ({ titre: t, desc, corps, actif, script = '' }) => `<!doctype html>
+const page = ({ titre: t, desc, corps, actif, script = '', base = '' }) => `<!doctype html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8">${base}
 <meta name="viewport" content="width=device-width,initial-scale=1">
 ${DEMO ? '<meta name="robots" content="noindex,nofollow">' : ''}
 <title>${e(t)}</title>
@@ -111,4 +111,8 @@ ecrire('credits.html', {
   titre: 'Crédits photo | Royal Green Media', desc: 'Origine des photographies.',
   corps: `<div class="large page-tete"><h1>Crédits photo</h1><p>Photographies d’illustration, libres de droits ou du domaine public.</p></div><ul class="large credits">${articles.map(a => `<li><a href="${e(a.photo.source)}" rel="noopener">${e(a.photo.legende)}</a> ${a.photo.auteur ? e(a.photo.auteur) + ', ' : ''}${a.photo.licence}</li>`).join('')}</ul>`,
 });
-console.log(`V2 : ${articles.length} articles, ${fs.readdirSync(OUT).filter(f => f.endsWith('.html')).length} pages dans site/public/v2/`);
+ecrire('404.html', {
+  titre: 'Page introuvable | Royal Green Media', desc: 'Cette page n’existe pas.', base: '<base href="/">',
+  corps: `<div class="large page-tete"><h1>Page introuvable</h1><p>Cette page n’existe pas ou a changé d’adresse. Voici de quoi lire.</p></div><div class="large g4">${articles.slice(0, 4).map(a => carte(a, { h: 2, rub: true, chapo: false })).join('')}</div>`,
+});
+console.log(`V2 : ${articles.length} articles, ${fs.readdirSync(OUT).filter(f => f.endsWith('.html')).length} pages dans site/public/`);
