@@ -23,7 +23,10 @@ h1 a:hover,h2 a:hover,h3 a:hover,footer a:hover,.credits a{text-decoration:under
 
 /* En-tête */
 .barre{background:var(--nuit);color:#fff;font:700 .8125rem/1.4 var(--sans)}
-.barre .large{display:flex;justify-content:space-between;gap:16px;padding:8px 0}
+.barre .large{display:flex;align-items:center;gap:20px;padding:6px 0}
+.barre time{margin-right:auto}
+.connexion{background:#fff;color:var(--nuit);padding:8px 14px;white-space:nowrap}
+.connexion:hover{background:#A9DFAE}
 .barre time::first-letter{text-transform:uppercase}
 .barre time{display:inline-block}
 .barre i{font-style:normal}
@@ -174,6 +177,7 @@ footer li a{display:block;padding:8px 0}
   form{flex:none}
   .barre{font-size:.75rem}
   .barre i{display:none}
+  .barre .large{gap:12px}
   .grande{aspect-ratio:auto}
   .grande>.vue{position:static;aspect-ratio:1}
   .grande>div{position:relative;width:calc(100% - 32px);margin-top:-72px;padding:18px 18px 4px 16px}
